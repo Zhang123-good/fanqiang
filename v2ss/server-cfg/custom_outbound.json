@@ -1,17 +1,49 @@
 [
-    {
-        "tag": "IPv4_out",
-        "protocol": "freedom"
-    },
-    {
-        "tag": "IPv6_out",
-        "protocol": "freedom",
-        "settings": {
-            "domainStrategy": "UseIPv6"
-        }
-    },
-    {
-        "protocol": "blackhole",
-        "tag": "block"
+  {
+    "tag": "freedom_ip",
+    "protocol": "freedom",
+    "settings": {
+      "domainStrategy": "UseIP"
     }
+  },
+  {
+    "tag": "IPv4_out",
+    "settings": {
+      "domainStrategy": "UseIPv4"
+    },
+    "protocol": "freedom"
+  },
+  {
+    "protocol": "blackhole",
+    "tag": "block"
+  },
+  {
+    "tag": "IPv6_out",
+    "protocol": "freedom",
+    "settings": {
+      "domainStrategy": "UseIPv6"
+    }
+  },
+  {
+    "tag": "WARP",
+    "protocol": "socks",
+    "settings": {
+      "servers": [
+        {
+          "address": "127.0.0.1",
+          "port": 40000
+        }
+      ]
+    }
+  },
+  {
+    "tag": "WARP6",
+    "protocol": "freedom",
+    "settings": {
+      "domainStrategy": "UseIPv6"
+    },
+    "proxySettings": {
+      "tag": "WARP"
+    }
+  }
 ]

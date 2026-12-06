@@ -1,9 +1,9 @@
 ## v2ray免费账号（长期更新）
 
-点击注册链接：<a href="https://w1.v2dns.xyz/auth/register?code=cd79" target="_blank">w1.v2dns.xyz</a>，注册后在该网站用户中心获取订阅链接或拷贝全部节点 URL，根据其用户中心的快速使用帮助下的相应操作系统的帮助文档操作即可。
+点击注册链接：<a href="https://w1.maxo.top/auth/register?code=cd79" target="_blank">w1.maxo.top</a>，注册后在该网站用户中心获取订阅链接或拷贝全部节点 URL，根据其用户中心的快速使用帮助下的相应操作系统的帮助文档操作即可。
 
 教育网的网友如果打不开上面的链接，请使用这个链接：
-https://cdn.v2free.net/auth/register?code=cd79
+https://cdn.maxo.top/auth/register?code=cd79
 
 注册后免费获得1024M初始流量，每日[签到](https://raw.githubusercontent.com/bannedbook/fanqiang/master/v2ss/images/checkin.jpg)可获得300-500M免费流量。
 注册登录后，用个人邀请链接 邀请新用户注册还可获得流量奖励，如果新用户成为付费用户，你还可以赚取高达20%终生佣金奖励。
@@ -26,11 +26,9 @@ https://cdn.v2free.net/auth/register?code=cd79
 
 VPS推荐：
 
-Vultr云主机新用户注册赠送100美元活动正在进行中，注意，必须是新用户，并通过[此引荐链接](https://www.vultr.com/?ref=8941510-8H) 注册、并绑定信用卡或Payapl，即可获得100美元余额赠送。
+[Vultr](https://www.vultr.com/?ref=6999340) （vps最低2.5美元/月，vultr全球17个服务器位置可选，包括日本、韩国、新加坡、洛杉矶、德国、荷兰等。支持支付宝和paypal付款。）
 
-[Vultr](https://www.vultr.com/?ref=8941510-8H) （vps最低2.5美元/月，vultr全球17个服务器位置可选，包括日本、韩国、新加坡、洛杉矶、德国、荷兰等。支持支付宝和paypal付款。）
-
-<a href="https://www.vultr.com/?ref=8941510-8H"><img src="https://www.vultr.com/media/banner_2.png" width="468" height="60"></a>
+<a href="https://www.vultr.com/?ref=6999340"><img src="https://www.vultr.com/media/banner_2.png" width="468" height="60"></a>
 
 
 
